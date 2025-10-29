@@ -1,1 +1,2 @@
-# craigdanieljohnson.github.io
+## Craig Johnson
+Software Developer and Game Designer
